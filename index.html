@@ -1,0 +1,29 @@
+<style>
+    body {
+        height: 100%;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: sans-serif;
+        fontsize: 14px
+    }
+</style>
+
+<div
+style="position: relative"
+id="parentDiv"
+>
+    <p
+    style="position: absolute; z-index: 10; color: white; left:10px; top: 10px; margin: 0; "
+    >
+        <span>Score: </span> <span id="scoreElement">0</span>
+    </p>
+    <canvas></canvas>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+crossorigin="anonymous"
+referrerpolicy="no-referrer"></script>
+<script src="./index.js"></script>
+
